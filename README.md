@@ -1,25 +1,79 @@
-<h1 align="center">Hi 👋, I'm Muhammad Furqan Abbas</h1>
-<h3 align="center">Associate Software Engineer @Stack360</h3>
+<h1 align="center">Hey 👋What's Up?</h1>
 
-🔭 Full Stack Developer passionate about building scalable and impactful web applications
+###
 
-👯 Open to collaborating on innovative projects, startups, and real-world problem-solving ideas
+<p align="left">I'm Muhammad Furqan Abbas, a Software Engineer with strong expertise in building scalable web and mobile applications with a solid foundation in databases, APIs, and modern DevOps practices. Passionate about writing clean and maintainable code.</p>
 
-📫 Reach me at: mfurqanabbas20@gmail.com
+###
 
-⚡ Fun fact: I turn coffee into code 😜
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/m_furqan_abbas10) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhammad-furqan-abbas-870125233/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@CodeWithFurqan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mfurqanabbas20@gmail.com) 
+<h2 align="left">I code with</h2>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mfurqanabbas20&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=mfurqanabbas20&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mfurqanabbas20&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+###
+  
+<!-- Frontend -->
+<img src="https://skillicons.dev/icons?i=html" height="60" alt="html" />
+<img src="https://skillicons.dev/icons?i=css" height="60" alt="css" />
+<img src="https://skillicons.dev/icons?i=bootstrap" height="60" alt="bootstrap" />
+<img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwind" />
+<img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript" />
+<img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript" />
+<img src="https://skillicons.dev/icons?i=react" height="60" alt="react" />
+<img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs" />
+<img src="https://skillicons.dev/icons?i=redux" height="60" alt="redux" />
 
----
-[![](https://visitcount.itsvg.in/api?id=mfurqanabbas20&icon=0&color=0)](https://visitcount.itsvg.in)
+<!-- Backend -->
+<img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="nodejs" />
+<img src="https://skillicons.dev/icons?i=express" height="60" alt="expressjs" />
+<img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs" />
+<img src="https://skillicons.dev/icons?i=mongodb" height="60" alt="mongodb" />
+  <!-- Programming Languages -->
+<img src="https://skillicons.dev/icons?i=java" height="60" alt="java" />
+<img src="https://skillicons.dev/icons?i=python" height="60" alt="python" />
+<img src="https://skillicons.dev/icons?i=cpp" height="60" alt="c++" />
+<img src="https://skillicons.dev/icons?i=cs" height="60" alt="c#" />
+<img src="https://skillicons.dev/icons?i=django" height="60" alt="django" />
+<img src="https://skillicons.dev/icons?i=dotnet" height="60" alt="aspnet" />
+<img src="https://skillicons.dev/icons?i=mysql" height="60" alt="mysql" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- DevOps & Tools -->
+<img src="https://skillicons.dev/icons?i=aws" height="60" alt="aws" />
+<img src="https://skillicons.dev/icons?i=docker" height="60" alt="docker" />
+<img src="https://skillicons.dev/icons?i=git" height="60" alt="git" />
+<img src="https://skillicons.dev/icons?i=githubactions" height="60" alt="github actions" />
+<img src="https://skillicons.dev/icons?i=postman" height="60" alt="postman" />
+<img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
+</div>
+
+###
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/muhammad-furqan-abbas-870125233/">
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+   <a href="https://mfurqanabbas.vercel.app/">
+       <img src="https://img.shields.io/static/v1?message=Portfolio&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="portfolio" />
+  </a>
+</div>
+
+###
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=mfurqanabbas20&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+<img 
+    src="https://github-readme-activity-graph.vercel.app/graph?username=mfurqanabbas20&theme=react-dark" 
+    height="300" 
+    alt="activity graph"
+  />
+</div>
+
+###
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph-dark.svg">
+  <!-- <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph.svg"> -->
+  <!-- <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph.svg"> -->
+</picture>
+
+###
