@@ -1,18 +1,23 @@
 <h1 align="center">Hey 👋What's Up?</h1>
 
 ###
-
-<p align="left">I'm Muhammad Furqan Abbas, a Software Engineer with strong expertise in building scalable web and mobile applications with a solid foundation in databases, APIs, and modern DevOps practices. Passionate about writing clean and maintainable code.</p>
-
-###
+<table width="100%">
+  <tr>
+    <td width="50%">
+      <p>I'm Muhammad Furqan Abbas, a Software Engineer with strong expertise in building scalable web and mobile applications with a solid foundation in databases, APIs, and modern DevOps practices. Passionate about writing clean and maintainable code.</p>
+    </td>
+    <td width="50%">
+      <img width="100%" src="https://streak-stats.demolab.com?user=mfurqanabbas20&locale=en&mode=daily&theme=aura&hide_border=true&border_radius=5&order=3" height="200" alt="streak graph"  />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
 <h2 align="left">I code with</h2>
-
-###
   
 <!-- Frontend -->
+<div align="left">
 <img src="https://skillicons.dev/icons?i=html" height="60" alt="html" />
 <img src="https://skillicons.dev/icons?i=css" height="60" alt="css" />
 <img src="https://skillicons.dev/icons?i=bootstrap" height="60" alt="bootstrap" />
@@ -45,6 +50,7 @@
 <img src="https://skillicons.dev/icons?i=postman" height="60" alt="postman" />
 <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
 </div>
+</div>
 
 ###
 
@@ -59,14 +65,8 @@
 
 ###
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=mfurqanabbas20&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-<img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mfurqanabbas20&theme=react-dark" 
-    height="300" 
-    alt="activity graph"
-  />
-</div>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mfurqanabbas20&radius=16&theme=github-dark&area=true&order=5" height="350" alt="activity-graph graph"  />
+
 
 ###
 
