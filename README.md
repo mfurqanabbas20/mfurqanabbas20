@@ -1,3 +1,13 @@
+<h1 align="center">Hi 👋, I'm Muhammad Furqan Abbas</h1>
+<h3 align="center">Associate Software Engineer @Stack360</h3>
+
+🔭 Full Stack Developer passionate about building scalable and impactful web applications
+
+👯 Open to collaborating on innovative projects, startups, and real-world problem-solving ideas
+
+📫 Reach me at: mfurqanabbas20@gmail.com
+
+⚡ Fun fact: I turn coffee into code 😜
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/m_furqan_abbas10) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/muhammad-furqan-abbas-870125233/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@CodeWithFurqan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mfurqanabbas20@gmail.com) 
