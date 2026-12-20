@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t d"><title id="t">Muhammad Furqan Abbas, full-stack engineer</title><desc id="d">A system diagram: Next.js and React Native clients call an API backed by PostgreSQL and Redis. Below it, a git push runs through GitHub Actions and Docker to AWS, which deploys the API.</desc>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}@media (prefers-reduced-motion:reduce){.p{display:none}}</style>
+<rect width="1200" height="400" rx="8" fill="#060C14"/>
+<text x="48" y="130" font-size="34" fill="#9DB0C6">Muhammad</text><text x="45" y="198" font-size="66" font-weight="700" letter-spacing="-1.5" fill="#F2F6FB">Furqan Abbas</text>
+<text x="48" y="256" font-size="25" fill="#F2F6FB">Full-stack engineer</text><text x="48" y="292" font-size="25" fill="#9DB0C6">Web, mobile and the pipeline</text><text x="48" y="326" font-size="25" fill="#9DB0C6">that ships them</text>
+<path d="M710 78 H750 V123 H790" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<path d="M710 168 H750 V123 H790" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<path d="M920 123 H960 V78 H1000" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<path d="M920 123 H960 V168 H1000" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<path d="M690 324 H740" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<path d="M860 324 H910" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<path d="M1020 324 H1070" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<path d="M1110 296 V246 H855 V151" fill="none" stroke="#22364F" stroke-width="2.5"/>
+<circle class="p" r="5" fill="#4A9BF5" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.6s" begin="0s" repeatCount="indefinite"/><animateMotion path="M710 78 H750 V123 H790" dur="2.6s" begin="0s" repeatCount="indefinite"/></circle>
+<circle class="p" r="5" fill="#4A9BF5" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="3.1s" begin="0.9s" repeatCount="indefinite"/><animateMotion path="M710 168 H750 V123 H790" dur="3.1s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle class="p" r="5" fill="#3DBD6E" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.3s" begin="0.5s" repeatCount="indefinite"/><animateMotion path="M920 123 H960 V78 H1000" dur="2.3s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle class="p" r="5" fill="#3DBD6E" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.9s" begin="1.3s" repeatCount="indefinite"/><animateMotion path="M920 123 H960 V168 H1000" dur="2.9s" begin="1.3s" repeatCount="indefinite"/></circle>
+<circle class="p" r="5" fill="#F5C842" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2s" begin="0s" repeatCount="indefinite"/><animateMotion path="M690 324 H740" dur="2s" begin="0s" repeatCount="indefinite"/></circle>
+<circle class="p" r="5" fill="#F5C842" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2s" begin="0.6s" repeatCount="indefinite"/><animateMotion path="M860 324 H910" dur="2s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle class="p" r="5" fill="#F5C842" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2s" begin="1.2s" repeatCount="indefinite"/><animateMotion path="M1020 324 H1070" dur="2s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle class="p" r="5" fill="#F5C842" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="3.4s" begin="0.4s" repeatCount="indefinite"/><animateMotion path="M1110 296 V246 H855 V151" dur="3.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+<rect x="550" y="50" width="160" height="56" rx="4" fill="#0D1826" stroke="#4A9BF5" stroke-width="2"/><text class="m" x="630.0" y="85" font-size="19" text-anchor="middle" fill="#F2F6FB">Next.js</text>
+<rect x="550" y="140" width="160" height="56" rx="4" fill="#0D1826" stroke="#4A9BF5" stroke-width="2"/><text class="m" x="630.0" y="175" font-size="19" text-anchor="middle" fill="#F2F6FB">React Native</text>
+<rect x="790" y="95" width="130" height="56" rx="4" fill="#0D1826" stroke="#F2F6FB" stroke-width="2"/><text class="m" x="855.0" y="130" font-size="19" text-anchor="middle" fill="#F2F6FB">API</text>
+<rect x="1000" y="50" width="150" height="56" rx="4" fill="#0D1826" stroke="#3DBD6E" stroke-width="2"/><text class="m" x="1075.0" y="85" font-size="19" text-anchor="middle" fill="#F2F6FB">PostgreSQL</text>
+<rect x="1000" y="140" width="150" height="56" rx="4" fill="#0D1826" stroke="#3DBD6E" stroke-width="2"/><text class="m" x="1075.0" y="175" font-size="19" text-anchor="middle" fill="#F2F6FB">Redis</text>
+<rect x="550" y="296" width="140" height="56" rx="4" fill="#0D1826" stroke="#F5C842" stroke-width="2"/><text class="m" x="620.0" y="331" font-size="19" text-anchor="middle" fill="#F2F6FB">git push</text>
+<rect x="740" y="296" width="120" height="56" rx="4" fill="#0D1826" stroke="#F5C842" stroke-width="2"/><text class="m" x="800.0" y="331" font-size="19" text-anchor="middle" fill="#F2F6FB">Actions</text>
+<rect x="910" y="296" width="110" height="56" rx="4" fill="#0D1826" stroke="#F5C842" stroke-width="2"/><text class="m" x="965.0" y="331" font-size="19" text-anchor="middle" fill="#F2F6FB">Docker</text>
+<rect x="1070" y="296" width="80" height="56" rx="4" fill="#0D1826" stroke="#F5C842" stroke-width="2"/><text class="m" x="1110.0" y="331" font-size="19" text-anchor="middle" fill="#F2F6FB">AWS</text>
+</svg>
